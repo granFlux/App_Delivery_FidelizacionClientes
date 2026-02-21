@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Seguimiento de Pedido en Vivo - granFlux</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b6cee",
+                        "background-light": "#ffffff",
+                        "background-dark": "#f6f6f8",
+                        "card-bg": "#f8f9fa",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-white font-display text-slate-900 overflow-hidden h-screen flex flex-col">
+<div class="relative flex-1 flex flex-col w-full h-full max-w-md mx-auto bg-white overflow-hidden p-6">
+<div class="flex items-center justify-between mb-8 pt-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 hover:bg-slate-200 text-slate-900 transition-colors">
+<span class="material-symbols-outlined text-xl">arrow_back</span>
+</button>
+<h2 class="text-sm font-bold uppercase tracking-wider text-slate-900">Estado del Pedido</h2>
+<div class="w-10"></div> 
+</div>
+<div class="flex items-start justify-between mb-10">
+<div>
+<div class="flex items-center gap-2 mb-2">
+<span class="text-primary text-sm font-bold uppercase tracking-wider">PEDIDO #2938</span>
+<span class="bg-blue-50 text-primary text-[10px] px-2 py-0.5 rounded-full font-bold">+50 pts Flux</span>
+</div>
+<h1 class="text-3xl font-bold text-slate-900 leading-tight mb-1">Sigue tu pedido</h1>
+<p class="text-slate-500 text-sm font-medium">Sushi Master • 2 artículos</p>
+</div>
+<div class="h-14 w-14 rounded-full bg-white flex items-center justify-center overflow-hidden border border-slate-100 shadow-sm">
+<img alt="Logo de Sushi Master" class="w-full h-full object-cover" data-alt="Logotipo del restaurante de sushi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgYGKnpuh5UyOe_F5z-7A8w_kabPho8alwpACvo6_kDM-nUhfeeIHWONO0CeNSSTFR7eQkPgYjq65fuoS42qtxKW3v83Ip2WrqmvwhN4_dXZCzmZ72Yxl-SjWEOYr66-4XzNLfa1dMUZUBrfZ-WZRW5hTNOX2lli16tclhwo5JtFxnbMWNkZ1XnvIffCMaIRXSAtzCTo7IkNv_bboUtjyqli7F6De413wOMkHKwbZlpopTexQt_jdjysNUiLg9pXopbL0OSOIr0fI"/>
+</div>
+</div>
+<div class="relative flex items-center justify-between mb-12 px-2">
+<div class="absolute top-[20px] left-0 w-full h-0.5 bg-slate-100 -z-10"></div>
+<div class="absolute top-[20px] left-0 w-[66%] h-0.5 bg-primary -z-0 transition-all duration-1000"></div>
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center border-4 border-white shadow-md shadow-blue-100">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<span class="text-[11px] font-semibold text-primary">Recibido</span>
+</div>
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center border-4 border-white shadow-md shadow-blue-100">
+<span class="material-symbols-outlined text-[18px]">outdoor_grill</span>
+</div>
+<span class="text-[11px] font-semibold text-primary">Preparando</span>
+</div>
+<div class="flex flex-col items-center gap-2 group relative">
+<div class="relative">
+<div class="absolute -top-1 -right-1 flex h-3 w-3 z-20">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-sky-500 border-2 border-white"></span>
+</div>
+<div class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center border-4 border-white shadow-xl shadow-blue-200 ring-4 ring-blue-50">
+<span class="material-symbols-outlined text-[24px]">electric_moped</span>
+</div>
+</div>
+<span class="text-[12px] font-bold text-slate-900 mt-1">En camino</span>
+</div>
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-10 h-10 rounded-full bg-slate-100 text-slate-300 flex items-center justify-center border-4 border-white">
+<span class="material-symbols-outlined text-[18px]">home</span>
+</div>
+<span class="text-[11px] font-semibold text-slate-300">Entregado</span>
+</div>
+</div>
+<div class="bg-card-bg rounded-2xl p-5 flex items-center gap-4 border border-slate-100 mb-auto shadow-sm">
+<div class="relative">
+<div class="h-16 w-16 rounded-full overflow-hidden border-2 border-white shadow-sm">
+<img alt="Retrato del conductor" class="w-full h-full object-cover" data-alt="Retrato del conductor Michael" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoUddHSIxBsFvsQYnKzPhAHNzFODzClgbQEDDFTdBzJW62LrasVwdbxEMaUdHqa-4rrWj12EnRkdi3-bwigkk2acMJUj3DNeWzXHoCuj_SQunkPmfEOsBOmCnzfFaRJPbEky0BPUf_N6iQExmNxk-_o_L8fz2j3BdhPCiuLLxbD0fY1R6tEACOYJhU4T-OdDg1ceicTWWdJI8Q0RebfR4geRYdC3LaaxwVNsTtBaADGF9Fbetv25lBOvhEgRJMrBa3JUuUUUrNmos"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-white p-1.5 rounded-full shadow-sm border border-slate-100">
+<span class="material-symbols-outlined text-primary text-[14px]">electric_moped</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-2 mb-1">
+<h3 class="text-lg font-bold text-slate-900 truncate">Michael B.</h3>
+<div class="flex items-center bg-yellow-50 px-1.5 py-0.5 rounded border border-yellow-100/50">
+<span class="material-symbols-outlined text-yellow-500 text-[14px] fill-current">star</span>
+<span class="text-xs font-bold text-slate-700 ml-1">4.9</span>
+</div>
+</div>
+<p class="text-xs font-medium text-slate-400 truncate uppercase tracking-wide">Scooter Eléctrico • YA-882-KL</p>
+</div>
+<button class="flex items-center justify-center h-12 w-12 rounded-full bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 hover:text-primary hover:border-blue-100 transition-all shadow-sm">
+<span class="material-symbols-outlined">call</span>
+</button>
+</div>
+<div class="mt-6 pb-6">
+<button class="w-full bg-primary hover:bg-blue-600 text-white font-bold h-14 rounded-2xl flex items-center justify-center gap-3 shadow-lg shadow-primary/20 transition-all active:scale-[0.98] text-[15px]">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span>Chat con el repartidor</span>
+</button>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>granFlux Checkout</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000000",
+                        "accent": "#666666",
+                        "background-light": "#FFFFFF",
+                        "surface-light": "#F9FAFB",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem", 
+                        "lg": "1.5rem", 
+                        "xl": "2rem", 
+                        "2xl": "2.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+        .peer:checked ~ div {
+            background-color: #000000;
+            border-color: #000000;
+        }
+        .peer:focus ~ div {
+            box-shadow: 0 0 0 2px #e5e7eb;
+        }
+        .peer:checked ~ span.right-label {
+            color: #ffffff;
+        }.toggle-bg {
+            background-color: #f3f4f6;
+            border-color: #e5e7eb;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-white text-black min-h-screen flex flex-col antialiased selection:bg-neutral-200 selection:text-black">
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+<div class="flex items-center justify-between px-4 py-4 max-w-lg mx-auto w-full">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-gray-100 transition-colors text-black">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight text-black">Pago</h1>
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-gray-100 transition-colors text-black">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+</header>
+<main class="flex-1 w-full max-w-lg mx-auto flex flex-col px-4 pt-4 pb-32">
+<div class="mb-6 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-10 rounded-full bg-gray-100 text-black border border-gray-200">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-xs font-medium text-gray-500 uppercase tracking-wider">Enviar a</p>
+<p class="text-sm font-bold text-black">Casa • 124 W 8th St</p>
+</div>
+</div>
+<button class="text-black text-sm font-bold underline decoration-gray-300 underline-offset-4">Editar</button>
+</div>
+<section class="space-y-4 mb-8">
+<h2 class="text-lg font-extrabold px-1 text-black">Tu Pedido</h2>
+<div class="flex items-center gap-4 bg-white p-3 rounded-xl border border-gray-200 shadow-sm hover:border-gray-300 transition-colors">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg size-16 shrink-0 bg-gray-100 grayscale" data-alt="Juicy gourmet burger on wooden board" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAqU326s18qF1rfDldbJq_WUHPnM6ng6n6nGaQ2XwwtNIJlyVje1qThKBxbxpeCPT_UPORrLM9Smx8pHrlIsKopeNyETh9EBknfZ9c42_h7l2kWydxD0E13_0Z9eOv7AU7IpGnu6KYzfApj9N6djcxu1SHMbe-vXelhk5nmtYmuoRu23Ukg4E075eyKaZsZRA_7xb_nKSVkUlLokv5umFSahN3RL4WMEPCXFmxoph1T9EVzdVTwq6FG2HtoPSbfKTDKECSalJOxlxM");'>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-base font-bold truncate pr-2 text-black">La Gran Burger</h3>
+<p class="text-base font-bold shrink-0 text-black">$14.50</p>
+</div>
+<p class="text-xs text-gray-500 truncate">Extra queso, Sin cebolla, Término Medio</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-1 bg-gray-50 rounded-lg py-1 px-2 border border-gray-200">
+<span class="text-xs font-bold text-gray-700">1x</span>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white p-3 rounded-xl border border-gray-200 shadow-sm hover:border-gray-300 transition-colors">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg size-16 shrink-0 bg-gray-100 grayscale" data-alt="Cold cola drink with ice and lime" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAta6e6eB3tXVo1EK3qC4LmEnArn8koe6AIrYpf9VhYCmlJmzYERhfcgPX6jV-lwWSaCHFehxWcWjB2Xvh7J6prEyoSg1WS_RWFQeiais_1nNexjlh_IRXjiHCiWApconvIzpfIhtKRh9XLBkwk2krRcpWlsXfUDORhTIVvd4TrvflaGVe8rP1LqeCxFcZS80qDbfm11ZAu3a-XNS2b3xfq1PGitP6buEtcMGtHtEFlFNG0VFYHQu8-EwZj-hwkVvOBOm8ApFiSVBg");'>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-base font-bold truncate pr-2 text-black">Flux Cola</h3>
+<p class="text-base font-bold shrink-0 text-black">$2.50</p>
+</div>
+<p class="text-xs text-gray-500 truncate">Tamaño regular, Sin hielo</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-1 bg-gray-50 rounded-lg py-1 px-2 border border-gray-200">
+<span class="text-xs font-bold text-gray-700">1x</span>
+</div>
+</div>
+</section>
+<section class="mb-8 relative overflow-hidden rounded-2xl bg-black border border-gray-800 p-5 shadow-xl">
+<div class="absolute inset-0 bg-gradient-to-br from-gray-900 to-black pointer-events-none"></div>
+<div class="relative z-10">
+<div class="flex justify-between items-center mb-4">
+<div class="flex items-center gap-2">
+<div class="bg-white/10 p-1.5 rounded-full text-white ring-1 ring-white/20">
+<span class="material-symbols-outlined text-[20px]">diamond</span>
+</div>
+<h3 class="text-white font-bold text-lg">Puntos granFlux</h3>
+</div>
+<span class="text-black font-bold bg-white px-3 py-1 rounded-full text-sm">1,250 Disp.</span>
+</div>
+<div class="bg-white/5 rounded-xl p-4 border border-white/10 backdrop-blur-sm">
+<div class="flex justify-between items-center mb-3">
+<span class="text-gray-300 text-sm font-medium">Usar 500 puntos</span>
+<span class="text-white font-bold text-lg">-$5.00</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer w-full group select-none">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-full h-12 bg-gray-800 rounded-full peer border border-gray-700 peer-checked:bg-white peer-checked:border-white transition-colors duration-300"></div>
+<div class="absolute left-1 top-1 w-10 h-10 bg-white border border-gray-300 rounded-full transition-all duration-300 peer-checked:translate-x-[calc(100%+170px)] peer-checked:bg-black peer-checked:border-black flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-black text-[18px] peer-checked:text-white transition-colors">
+                                chevron_right
+                            </span>
+</div>
+<span class="absolute left-0 w-1/2 text-center text-sm font-semibold text-gray-400 peer-checked:text-gray-300 transition-colors z-10 pointer-events-none opacity-100 peer-checked:opacity-50">Ganar</span>
+<span class="right-label absolute right-0 w-1/2 text-center text-sm font-bold text-black transition-colors z-10 pointer-events-none flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[16px] hidden peer-checked:inline-block">check</span>
+                             Aplicar
+                        </span>
+</label>
+<p class="text-xs text-center mt-3 text-gray-400">Aplicar puntos para descuento</p>
+</div>
+</div>
+</section>
+<section class="space-y-3 mb-6 px-1">
+<div class="flex justify-between items-center text-gray-600 text-sm">
+<span>Subtotal</span>
+<span class="font-medium text-black">$17.00</span>
+</div>
+<div class="flex justify-between items-center text-gray-600 text-sm">
+<span>Envío</span>
+<span class="font-medium text-black">$2.99</span>
+</div>
+<div class="flex justify-between items-center text-gray-600 text-sm">
+<span>Impuestos (8%)</span>
+<span class="font-medium text-black">$1.36</span>
+</div>
+<div class="flex justify-between items-center text-black text-sm font-bold">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">loyalty</span> Descuento</span>
+<span>-$5.00</span>
+</div>
+<div class="h-px bg-gray-200 my-4 border-dashed border-gray-300"></div>
+<div class="flex justify-between items-end">
+<span class="text-lg font-bold text-black">Total a pagar</span>
+<div class="text-right">
+<span class="block text-3xl font-extrabold text-black tracking-tight">$16.35</span>
+<span class="text-xs text-gray-500 font-medium">Incluye impuestos</span>
+</div>
+</div>
+</section>
+</main>
+<div class="fixed bottom-0 left-0 w-full bg-white border-t border-gray-100 p-4 pb-8 z-50 shadow-[0_-5px_15px_-5px_rgba(0,0,0,0.05)]">
+<div class="max-w-lg mx-auto w-full flex items-center gap-4">
+<div class="flex flex-col items-start justify-center pl-1">
+<span class="text-xs text-gray-500 font-medium uppercase tracking-wide">Puntos que ganarás</span>
+<span class="text-sm font-bold text-black flex items-center gap-1">
+                    +250 pts
+                </span>
+</div>
+<button class="flex-1 bg-black hover:bg-gray-900 active:scale-[0.98] transition-all h-14 rounded-full flex items-center justify-between px-6 shadow-xl shadow-black/20 text-white group">
+<span class="font-bold text-lg">Realizar Pedido</span>
+<div class="bg-white/20 rounded-full py-1 px-3 text-sm font-bold backdrop-blur-sm group-hover:bg-white/30 transition-colors">
+                    $16.35
+                </div>
+</button>
+</div>
+</div>
+
+</body></html>

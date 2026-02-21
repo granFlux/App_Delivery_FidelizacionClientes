@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Catálogo de Premios granFlux</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1a1a1a", // Deep black/charcoal from logo
+                        secondary: "#4a4a4a", // Medium grey
+                        accent: "#787878", // Lighter grey for UI elements
+                        "background-light": "#f5f5f5", // Very light grey paper tone
+                        "background-dark": "#121212", // Deep dark mode background
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1e1e1e",
+                    },
+                    fontFamily: {
+                        display: ["Outfit", "sans-serif"],
+                        body: ["Outfit", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "1rem",
+                        'xl': '1.5rem',
+                        '2xl': '2rem',
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-primary dark:text-gray-100 min-h-screen transition-colors duration-300 antialiased selection:bg-black selection:text-white dark:selection:bg-white dark:selection:text-black">
+<div class="h-12 w-full fixed top-0 left-0 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md z-50"></div>
+<div class="max-w-md mx-auto relative pt-14 pb-24 px-6 min-h-screen">
+<header class="flex justify-between items-center mb-8">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 text-primary dark:text-white">
+<svg fill="currentColor" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<circle cx="25" cy="65" fill="none" r="10" stroke="currentColor" stroke-width="8"></circle>
+<circle cx="25" cy="25" fill="none" r="10" stroke="currentColor" stroke-width="8"></circle>
+<line stroke="currentColor" stroke-linecap="round" stroke-width="8" x1="25" x2="25" y1="35" y2="55"></line>
+<line stroke="currentColor" stroke-linecap="round" stroke-width="8" x1="10" x2="40" y1="45" y2="45"></line>
+<circle cx="10" cy="45" fill="currentColor" r="5"></circle>
+</svg>
+</div>
+<span class="text-xl font-light tracking-tight">gran<span class="font-bold">Flux</span></span>
+</div>
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors">
+<span class="material-icons-round text-2xl text-secondary dark:text-gray-300">notifications_none</span>
+</button>
+</header>
+<div class="bg-primary text-white rounded-2xl p-6 mb-8 shadow-xl shadow-primary/20 relative overflow-hidden">
+<div class="absolute top-0 right-0 -mt-8 -mr-8 w-32 h-32 bg-white opacity-5 rounded-full blur-2xl"></div>
+<div class="absolute bottom-0 left-0 -mb-8 -ml-8 w-32 h-32 bg-white opacity-5 rounded-full blur-2xl"></div>
+<div class="relative z-10">
+<p class="text-sm text-gray-400 font-medium tracking-wider uppercase mb-1">Tus Puntos</p>
+<div class="flex items-baseline gap-2">
+<h1 class="text-5xl font-bold tracking-tighter">2,450</h1>
+<span class="text-lg text-gray-400">pts</span>
+</div>
+<div class="mt-6 flex gap-3">
+<div class="bg-white/10 backdrop-blur-sm rounded-lg px-4 py-2 flex-1">
+<span class="block text-xs text-gray-400">Nivel</span>
+<span class="font-semibold text-sm">Miembro Platino</span>
+</div>
+<div class="bg-white/10 backdrop-blur-sm rounded-lg px-4 py-2 flex-1">
+<span class="block text-xs text-gray-400">Vence</span>
+<span class="font-semibold text-sm">0 pts</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex gap-3 overflow-x-auto scrollbar-hide mb-8 pb-2">
+<button class="px-5 py-2.5 rounded-full bg-primary text-white text-sm font-medium whitespace-nowrap shadow-md">Todo</button>
+<button class="px-5 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-700 text-secondary dark:text-gray-300 text-sm font-medium whitespace-nowrap hover:border-gray-400 dark:hover:border-gray-500 transition-colors">Comida y Bebida</button>
+<button class="px-5 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-700 text-secondary dark:text-gray-300 text-sm font-medium whitespace-nowrap hover:border-gray-400 dark:hover:border-gray-500 transition-colors">Merch</button>
+<button class="px-5 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-700 text-secondary dark:text-gray-300 text-sm font-medium whitespace-nowrap hover:border-gray-400 dark:hover:border-gray-500 transition-colors">Experiencias</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl p-3 shadow-sm hover:shadow-md transition-all duration-300 cursor-pointer border border-transparent hover:border-gray-200 dark:hover:border-gray-700">
+<div class="relative aspect-square rounded-xl overflow-hidden mb-3 bg-gray-100 dark:bg-gray-800">
+<img alt="Pour over coffee" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmI64Oblegfvpjg-lSOFP8Mc39B2otJFvF9xRNxJTU510bLDlKokcXP41bqy_PPDW33h_99bMpm4LXGB065VUA0q4wafDg7z6NZpvB1DvJXXxCF0BoSXuey4PrLDULx-tKLA2_mzX5QeWCsFX2KQqblX1_2bCNasEzZfkHnCuP7faFrd5PVUxw-LaW9aIa77qV2VkwHMLdjBoKckOWk45FnlUMiGM3LTT8ZDJPHMxTi9l4BMk93JS8igSEPVeEroIeYSiLMGxQjew"/>
+<div class="absolute top-2 right-2 bg-white/90 dark:bg-black/80 backdrop-blur-sm px-2 py-1 rounded-md text-xs font-bold text-primary dark:text-white shadow-sm">
+                        Gratis
+                    </div>
+</div>
+<h3 class="font-bold text-primary dark:text-white text-base leading-tight mb-1">Café Artesanal</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mb-3 line-clamp-1">Grano etíope de origen único</p>
+<div class="flex items-center justify-between">
+<span class="font-bold text-sm text-primary dark:text-white">500 pts</span>
+<button class="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center group-hover:bg-primary group-hover:text-white dark:group-hover:bg-white dark:group-hover:text-black transition-colors" title="Canjear">
+<span class="material-icons-round text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl p-3 shadow-sm hover:shadow-md transition-all duration-300 cursor-pointer border border-transparent hover:border-gray-200 dark:hover:border-gray-700">
+<div class="relative aspect-square rounded-xl overflow-hidden mb-3 bg-gray-100 dark:bg-gray-800">
+<img alt="Gourmet Burger" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3vryM8WBPU8Rs2mqd0VFoWYBR-5GkSH7-POu63AtFJkCOmB_MMCVAmNoaz1pB8if81rzAnz-OZDOtWrLj0x_MkrOKLgPxsvTrlFFxNZPWb51ORpzqJck-kKlkch1tp4f5PJwTNM2CXj2H4pqIxpv6WxVDXOMW61z8813GikMH7cb7fgausQLoI1r7KXmCYvFsPHi48OWfLQ-1_4TbK3Aw4eiwksXVsm-FlkMtnqJH5z1dgbHg_265v2U-MmKExqR_ZeMMejiN1tw"/>
+<div class="absolute top-2 right-2 bg-primary text-white px-2 py-1 rounded-md text-xs font-bold shadow-sm">
+                        50% DESC
+                    </div>
+</div>
+<h3 class="font-bold text-primary dark:text-white text-base leading-tight mb-1">Hamburguesa Flux</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mb-3 line-clamp-1">Carne Wagyu con alioli de trufa</p>
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-bold text-sm text-primary dark:text-white">850 pts</span>
+</div>
+<button class="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center group-hover:bg-primary group-hover:text-white dark:group-hover:bg-white dark:group-hover:text-black transition-colors" title="Canjear">
+<span class="material-icons-round text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl p-3 shadow-sm hover:shadow-md transition-all duration-300 cursor-pointer border border-transparent hover:border-gray-200 dark:hover:border-gray-700">
+<div class="relative aspect-square rounded-xl overflow-hidden mb-3 bg-gray-100 dark:bg-gray-800">
+<img alt="granFlux T-shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH2mbaaG2SrvRDyXRdrbsZ5_7pU_3j5pTaKs1V8ea35nFdlQBLsW3NR_fZD-sNN092W6RoztinqVrnM8EjjRUTqVHLxS8tmOIlhotMLB_r1OQq1N0iIjDXAmmEuG-4V8fM5zojthGkxoOT-0w10DILR_Pzg8GipNDZJQL64kBAp0tDxXJB6fd09dFAMIAHA5od8I62-MrNQ84_mcIQ43cuDZQ4XLvlql-Z8I21N1UCZqjlfGyGV982_NFglLkRcOJOsgp-g7-LI0o"/>
+</div>
+<h3 class="font-bold text-primary dark:text-white text-base leading-tight mb-1">Camiseta Minimal</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mb-3 line-clamp-1">Edición limitada algodón orgánico</p>
+<div class="flex items-center justify-between">
+<div class="flex flex-col leading-none">
+<span class="font-bold text-sm text-primary dark:text-white">2,000 pts</span>
+<span class="text-[10px] text-gray-400">+ $10.00</span>
+</div>
+<button class="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center group-hover:bg-primary group-hover:text-white dark:group-hover:bg-white dark:group-hover:text-black transition-colors" title="Puntos + Efectivo">
+<span class="material-icons-round text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl p-3 shadow-sm hover:shadow-md transition-all duration-300 cursor-pointer border border-transparent hover:border-gray-200 dark:hover:border-gray-700">
+<div class="relative aspect-square rounded-xl overflow-hidden mb-3 bg-gray-100 dark:bg-gray-800">
+<img alt="Coffee beans bag" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoDVWa_Yc2kmdTo0Vdy0E5yaI3k7VWYmRolczS2QmDzvBP9__m1Axu_bhP9zuDet04knqeMBpkaGq22Zd1QXGt-RvzWX4-SvyKUsXuuL858MrsTLALsSZaHyMQrLWQ1CLpB-fJiKjvIWfZDfPhm_qNaS0GR4PzbByl8-Hb3RU4eXfkYCtyMEw5terMJpUoNQhYry3uT3tTdZr0t6aCvSBMcuccPBZ9mhTVwtqmIN3Tg1wog_7wmrlAwnSBcu8tTgK5l7uoMtRHqTY"/>
+</div>
+<h3 class="font-bold text-primary dark:text-white text-base leading-tight mb-1">Mezcla Casa 250g</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mb-3 line-clamp-1">Granos de tueste oscuro</p>
+<div class="flex items-center justify-between">
+<span class="font-bold text-sm text-primary dark:text-white">1,200 pts</span>
+<button class="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center group-hover:bg-primary group-hover:text-white dark:group-hover:bg-white dark:group-hover:text-black transition-colors" title="Canjear">
+<span class="material-icons-round text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl p-3 shadow-sm hover:shadow-md transition-all duration-300 cursor-pointer border border-transparent hover:border-gray-200 dark:hover:border-gray-700">
+<div class="relative aspect-square rounded-xl overflow-hidden mb-3 bg-gray-100 dark:bg-gray-800">
+<img alt="Tote Bag" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj2x9qca6zB9mc8Bcju3v0d0WaxBng7y_XsyBgpux9tMslVdHxU5Od18ibGceWB2ZYFY0WtMxOO-mUYOrVlncuZOyWqZ6G7xNrWqLcgh0NwFmLOjp6OxwgrUYHjjf6_S2lhaqoH0Rlc2bMrNlrQQ0Q1y_1JPT0SHc4wtXqbGlZC2si547EFr_YVckQsrQgSmfdaY21RArXTlMhRkoGGoqGgE1ETptltLOP-t7U9obiZ55-mgAKQD1c76x_HNKmB5tdi7TD9gagd60"/>
+</div>
+<h3 class="font-bold text-primary dark:text-white text-base leading-tight mb-1">Bolsa de Tela</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mb-3 line-clamp-1">Resistente para uso diario</p>
+<div class="flex items-center justify-between">
+<span class="font-bold text-sm text-primary dark:text-white">1,500 pts</span>
+<button class="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center group-hover:bg-primary group-hover:text-white dark:group-hover:bg-white dark:group-hover:text-black transition-colors" title="Canjear">
+<span class="material-icons-round text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl p-3 shadow-sm hover:shadow-md transition-all duration-300 cursor-pointer border border-transparent hover:border-gray-200 dark:hover:border-gray-700 col-span-1">
+<div class="relative aspect-square rounded-xl overflow-hidden mb-3 bg-gray-100 dark:bg-gray-800">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/80 to-transparent z-10"></div>
+<img alt="Donut Box" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7ICovq2lA4EAto97X_DHCGUMOjKdrDKDDBvQ4iPZWHReBPFEF2bXX9F6q0lTMH-yqh41ULazbhyCeBi6MavWAQP7VPPqlNLiwOR-5WaZwd1DfuypCxyzyUFQS_leR8pTXMorHzX-2vnglBV5bb4pc2EIwYTpzN3R4ZbmiVrXWxyH8BjNX3XAb8BMwbwTx_wsy8bQwTlD9J_9DhR0Isb2Ai6aEEOjaaZON559fxcGzI_S0Xy8IHE9br-YXWpTginGsr6ktn9wNz4w"/>
+<span class="absolute bottom-2 left-2 z-20 text-white text-xs font-bold">Mejor Valor</span>
+</div>
+<h3 class="font-bold text-primary dark:text-white text-base leading-tight mb-1">Caja Fiesta</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mb-3 line-clamp-1">12 pasteles surtidos</p>
+<div class="flex items-center justify-between">
+<span class="font-bold text-sm text-primary dark:text-white">3,000 pts</span>
+<button class="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center group-hover:bg-primary group-hover:text-white dark:group-hover:bg-white dark:group-hover:text-black transition-colors" title="Canjear">
+<span class="material-icons-round text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 w-full bg-white dark:bg-surface-dark border-t border-gray-100 dark:border-gray-800 pb-safe pt-2 px-6 z-50">
+<div class="flex justify-between items-end max-w-md mx-auto pb-4">
+<button class="flex flex-col items-center gap-1 w-12 group">
+<span class="material-icons-round text-2xl text-gray-400 group-hover:text-primary dark:group-hover:text-white transition-colors">home</span>
+<span class="text-[10px] font-medium text-gray-400 group-hover:text-primary dark:group-hover:text-white">Inicio</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-12 group">
+<span class="material-icons-round text-2xl text-gray-400 group-hover:text-primary dark:group-hover:text-white transition-colors">local_offer</span>
+<span class="text-[10px] font-medium text-gray-400 group-hover:text-primary dark:group-hover:text-white">Ofertas</span>
+</button>
+<div class="relative -top-5">
+<button class="bg-primary text-white w-14 h-14 rounded-full shadow-lg shadow-primary/30 flex items-center justify-center transform hover:scale-105 transition-transform">
+<span class="material-icons-round text-2xl">star</span>
+</button>
+<span class="absolute -bottom-5 left-1/2 transform -translate-x-1/2 text-[10px] font-bold text-primary dark:text-white mt-1">Premios</span>
+</div>
+<button class="flex flex-col items-center gap-1 w-12 group">
+<span class="material-icons-round text-2xl text-gray-400 group-hover:text-primary dark:group-hover:text-white transition-colors">receipt_long</span>
+<span class="text-[10px] font-medium text-gray-400 group-hover:text-primary dark:group-hover:text-white">Pedidos</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-12 group">
+<span class="material-icons-round text-2xl text-gray-400 group-hover:text-primary dark:group-hover:text-white transition-colors">person</span>
+<span class="text-[10px] font-medium text-gray-400 group-hover:text-primary dark:group-hover:text-white">Perfil</span>
+</button>
+</div>
+</div>
+</body></html>
